@@ -2,8 +2,6 @@
 
 En esta sección se detallan las funcionalidades que están siendo sometidas a pruebas mediante los 10 escenarios establecidos.
 
-## Escenarios de Prueba
-
 1. **Login**
 2. **Crear Post**
 3. **Listar Post**
