@@ -24,3 +24,7 @@ En el escenario de prueba para visualizar el view site, no fue posible encontrar
 
 A pesar de las observaciones mencionadas anteriormente, se espera que todos los demás escenarios de prueba funcionen correctamente.
 
+## Ghost en Render
+Este es el Link de página despliegue público! 
+https://ghost-3llp.onrender.com/ghost/#/signin
+
