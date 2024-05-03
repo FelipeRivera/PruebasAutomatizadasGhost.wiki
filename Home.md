@@ -1,6 +1,6 @@
 # Funcionalidades Bajo Pruebas
 
-En esta sección se detallan las funcionalidades que están siendo sometidas a pruebas, junto con los escenarios de prueba asociados.
+En esta sección se detallan las funcionalidades que están siendo sometidas a pruebas mediante los 10 escenarios establecidos.
 
 ## Escenarios de Prueba
 
