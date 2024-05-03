@@ -14,13 +14,13 @@ Se observó que el escenario de prueba para crear un borrador es un poco flaky. 
 
 ### Problemas con la Barra de Búsqueda
 
-Durante la prueba del escenario de búsqueda, se identificó que la barra de búsqueda no funcionaba correctamente. Esto afectó la capacidad de encontrar la publicación creada durante la prueba.
+Durante la prueba del escenario de búsqueda, se identificó que la barra de búsqueda no funcionaba correctamente durante el test, pero sí en las pruebas manuales. Esto afectó la capacidad de encontrar la publicación creada durante la prueba.
 
 ### Dificultades en la Visualización del View Site
 
-En el escenario de prueba para visualizar el sitio, no fue posible encontrar ningún elemento desplegado dentro del View Site. Esto sugiere un problema potencial con la renderización o disponibilidad de los elementos en el entorno de prueba.
+En el escenario de prueba para visualizar el view site, no fue posible encontrar ningún elemento desplegado dentro del View Site.
 
 ## Notas Finales
 
-A pesar de las observaciones mencionadas anteriormente, se espera que todos los demás escenarios de prueba funcionen correctamente. Se recomienda abordar las áreas identificadas para mejorar la estabilidad y confiabilidad de las pruebas automatizadas.
+A pesar de las observaciones mencionadas anteriormente, se espera que todos los demás escenarios de prueba funcionen correctamente.
 
