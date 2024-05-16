@@ -1,6 +1,6 @@
 # Generación de datos Dynamic
 
-Para la generación de datos dynamic se utilizó una API de Mockaroo la cual tenía como schema una base de datos que retorna naughty strings aleatorios. Esta data es jalada por Kraken cada vez que va a ejecutar los escenarios y el JSON generado por Mockaroo es sobrescrito al `properties.json` de Kraken.
+Para la generación de datos dynamic se utilizó una API de Mockaroo la cual tenía como schema una base de datos que retorna naughty strings aleatorios por cada fila. Esta data es jalada por Kraken cada vez que va a ejecutar los escenarios y el JSON generado por Mockaroo es sobrescrito al `properties.json` de Kraken.
 ## Shema dynamic
 ![Screenshot 2024-05-15 at 9 54 51 PM](https://github.com/FelipeRivera/PruebasAutomatizadasGhost/assets/13543161/89e8ce71-63be-407d-b216-95738e2ba5d9)
 ## API dynamic
