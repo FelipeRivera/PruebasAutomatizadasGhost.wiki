@@ -67,3 +67,5 @@ async function updatePropertiesFile(url) {
 Given('I fetch the testing data {kraken-string}', async function (url) {
     await updatePropertiesFile(url);
 });
+
+#### Cada vez que se corren los escenarios, Mockaroo retorna una combinación diferente del JSON permitiendo alternar en los valores ya determinados. 
