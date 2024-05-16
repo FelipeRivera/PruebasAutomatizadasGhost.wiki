@@ -14,6 +14,7 @@ https://my.api.mockaroo.com/base.json?key=db3b3f50
 #### Invocación utilizando Gherkin
 <img width="862" alt="Screenshot 2024-05-15 at 9 34 42 PM" src="https://github.com/FelipeRivera/PruebasAutomatizadasGhost/assets/13543161/be81bb7e-a69d-4e8b-a77c-5f14fd6c8410">
 
+#### Cada vez que se corren los escenarios, Mockaroo retorna una combinación diferente del JSON permitiendo alternar en los valores ya determinados.
 #### Este código jala el JSON de la API seleccionada y sobreescribe el properties.json de kraken. 
 ```javascript
 const https = require('https');
@@ -66,6 +67,4 @@ async function updatePropertiesFile(url) {
 
 Given('I fetch the testing data {kraken-string}', async function (url) {
     await updatePropertiesFile(url);
-});
-
-#### Cada vez que se corren los escenarios, Mockaroo retorna una combinación diferente del JSON permitiendo alternar en los valores ya determinados. 
+}); 
